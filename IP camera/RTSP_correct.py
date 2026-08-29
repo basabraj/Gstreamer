@@ -5,7 +5,7 @@ from gi.repository import Gst, GLib
 
 Gst.init(None)
 
-RTSP_URL = "rtsp://admin:Digital%40123@192.168.96.104:554/live3.sdp"
+RTSP_URL = "rtsp://admin:Digital%40123@192.168.96.83:554/live1.sdp"
 
 pipeline_in = Gst.Pipeline.new("pipeline")
 
